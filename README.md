@@ -137,6 +137,25 @@ print(result)
 - pytesseract
 - pillow
 
+### 本地 MCP 配置
+
+在本地开发和测试环境中，可以使用以下 MCP 配置信息：
+
+```json
+{
+  "mcpServers": {
+    "document-reader": {
+      "command": "C:\\ProgramData\\anaconda3\\envs\\docmcp\\python.exe",
+      "args": [
+        "C:\\codes\\doc-mcp-server\\src\\server.py"
+      ]
+    }
+  }
+}
+```
+
+此配置适用于本地开发和测试环境，使用 Anaconda 环境中的 Python 解释器运行服务。确保路径引用准确无误，根据实际安装位置进行调整。
+
 ## 常见问题解答
 
 1. **OCR 功能无法使用**
