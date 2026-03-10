@@ -1,0 +1,8 @@
+version: "3"
+
+services:
+
+  doc-mcp:
+    build: .
+    container_name: doc-mcp-server
+    restart: always
